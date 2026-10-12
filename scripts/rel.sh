@@ -66,13 +66,13 @@ else
     NEWS='No news are available for this release.'
 fi
 
-case "$5" in
+case "${5:-0}" in
     0) EDIT= ;;
     1) EDIT='-e' ;;
 esac
 
 if [ "$SRC_LOG" ] && [ ! "$SRC_LOG" = "$LOG" ]; then
-    git tag "$EDIT" -m \
+    git tag $EDIT -m \
 "shell-glossary $1
 
 $NEWS
@@ -83,7 +83,7 @@ $SRC_LOG
 - Complete log between $2 and $1 (${3%"${3#???????}"}):
 $LOG" -as "$1" "$3"
 elif [ "$LOG" ]; then
-    git tag "$EDIT" -m \
+    git tag $EDIT -m \
 "shell-glossary $1
 
 $NEWS
@@ -91,5 +91,5 @@ $NEWS
 - Complete log between $2 and $1 (${3%"${3#???????}"}):
 $LOG" -as "$1" "$3"
 else
-    git tag "$EDIT" -m "shell-glossary $1" -as "$1" "$3"
+    git tag $EDIT -m "shell-glossary $1" -as "$1" "$3"
 fi
