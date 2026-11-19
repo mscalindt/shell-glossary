@@ -1,6 +1,12 @@
 shell-glossary NEWS
 
 
+2026-11-19 - 2026-11-19
+=======================
+* shell-glossary can now be built as a library suitable for sourcing by shell
+  scripts.
+
+
 2026-09-16 - 2026-09-16
 =======================
 * Removed libfile_n_add() and libfile_n_rem(). The former used user input

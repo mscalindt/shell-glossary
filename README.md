@@ -2,12 +2,13 @@
 
 1. [Introduction](#introduction)
 2. [Roadmap](#roadmap)
-3. [Releases](#releases)
-4. [Contributors](#contributors)
-5. [License](#license)
-6. [Notice](#notice)
-7. [Collection 1: General POSIX Shell Functions](#collection-1-general-posix-shell-functions)
-8. [Collection 2: POSIX Shell Functions for Shell Option Parsing](#collection-2-posix-shell-functions-for-shell-option-parsing)
+3. [Build](#build)
+4. [Releases](#releases)
+5. [Contributors](#contributors)
+6. [License](#license)
+7. [Notice](#notice)
+8. [Collection 1: General POSIX Shell Functions](#collection-1-general-posix-shell-functions)
+9. [Collection 2: POSIX Shell Functions for Shell Option Parsing](#collection-2-posix-shell-functions-for-shell-option-parsing)
 
 ## Introduction
 
@@ -50,6 +51,14 @@ criteria in [Roadmap](#roadmap) are met.
 * Manpage of `shell-glossary`.
   * Provide manpage equivalents of the function documentation headers.
 * Makefile to build src/ into a `shell-glossary` file.
+
+## Build
+
+```
+git clone https://github.com/mscalindt/shell-glossary
+cd shell-glossary
+make
+```
 
 ## Releases
 
