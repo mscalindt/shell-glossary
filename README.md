@@ -48,9 +48,9 @@ criteria in [Roadmap](#roadmap) are met.
   * Assert code for style.
 * Assertable function documentation header syntax.
   * Assertable function documentation header.
-* Manpage of `shell-glossary`.
+* ~~Manpage of `shell-glossary`.~~ (Done: a9f4a36)
   * Provide manpage equivalents of the function documentation headers.
-* Makefile to build src/ into a `shell-glossary` file.
+* ~~Makefile to build src/ into a `shell-glossary` file.~~ (Done: a9f4a36)
 
 ## Build
 
