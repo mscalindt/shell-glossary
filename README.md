@@ -20,19 +20,10 @@ use; or about ~4K portable (and documented) LOC with powerful capabilities,
 precisely.
 
 ```
-$ bash showcase.sh "$PWD"/src
-20260328
-real 0.05
-user 0.05
-sys 0.00
-4127 LOC
-
-$ cat showcase.sh
-git describe
-for f in "$1"/*; do . "$f"; done
-c() { c="$((${c:-0}+1))"; }
-time -p { for f in "$1"/*; do for_fline -shell "$f" c; done; }
-printf "%s\n" "$c LOC"
+$ git describe
+20261120
+$ wc -l ./shell-glossary
+4458 ./shell-glossary
 ```
 
 Currently, the state of the functions is considered unstable until certain
