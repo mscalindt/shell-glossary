@@ -65,7 +65,7 @@ FORCE:
            ./src/sline \
            ./src/sq_arg \
            ./src/sq_arg_extract
-	@sh ./scripts/build.sh "$(PROG)" $^
+	@sh ./scripts/build.sh $@ $^
 
 clean: FORCE
 	rm -fv ./$(PROG)

@@ -1,6 +1,3 @@
-# $1  = name
-# $2+ = source files
-
 set -e
 
 NAME="$1"
@@ -13,7 +10,5 @@ for _arg in "$@"; do
 $(cat "$_arg")"
 done
 
-printf "%s\n" "$FILE" > ./"$NAME"
-chmod 0755 ./"$NAME" || :
-
+printf "%s\n" "$FILE" > "$NAME"
 printf "%s\n" "> $PWD/$NAME"
