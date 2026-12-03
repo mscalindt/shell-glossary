@@ -8,6 +8,11 @@ shell-glossary NEWS
   easy of use and unambiguous lexical representation.
   Breaking (backward-incompatible) change.
 
+* Defined 'canonical path' term and qualities for path_spec_fs(). Additionally,
+  all trailing slash characters are now being stripped to avoid complex
+  ambiguity and any implementation-defined behavior clash.
+  Breaking (backward-incompatible) change.
+
 
 2026-11-19 - 2026-11-19
 =======================

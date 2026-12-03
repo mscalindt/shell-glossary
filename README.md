@@ -165,7 +165,7 @@ Create N amount of character(s) using PE
 - [PATH_SPEC()](src/path_spec):
 Lexically normalize a path into a canonical path
 - [PATH_SPEC_FS()](src/path_spec_fs):
-Semantically normalize a path into an assertable canonical path
+Semantically normalize a path into a canonical path
 - [PATH_SPEC_STATIC()](src/path_spec_static):
 Modify a path string
 - [PATH_STRIP()](src/path_strip):
