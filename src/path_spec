@@ -1,10 +1,20 @@
 #! .desc:
-# Lexically normalize a path into an assertable canonical path
+# Lexically normalize a path into a canonical path
 #! .params:
 # [$1] - path
 #! .desc.ext:
+# Canonical paths are largely an implementation-defined string.
+# Here, they have the following essential and lexical qualities:
+# - Absolute path.
+# - `.` and `..` are resolved, thus not present.
+# - Multiple consecutive slash characters are collapsed into one.
+# - All trailing slash characters are stripped.
+#
+# In all cases, matching POSIX behavior, the path always resolves to at least
+# root (`/`); thus, the returned path string cannot ever be empty.
+#
 # For more information, refer to the documentation of path_spec_static().
 #.
 path_spec() {
-    path_spec_static -abcklmr "$@"  # -> $_path
+    path_spec_static -abcmry "$@"  # -> $_path
 }

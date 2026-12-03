@@ -163,7 +163,7 @@ Unset a bit, the power of 2, in a pseudo-bitmask shell variable
 - [NUM_TO_CHAR()](src/num_to_char):
 Create N amount of character(s) using PE
 - [PATH_SPEC()](src/path_spec):
-Lexically normalize a path into an assertable canonical path
+Lexically normalize a path into a canonical path
 - [PATH_SPEC_FS()](src/path_spec_fs):
 Semantically normalize a path into an assertable canonical path
 - [PATH_SPEC_STATIC()](src/path_spec_static):

@@ -1,6 +1,14 @@
 shell-glossary NEWS
 
 
+2026-12-03 - 2026-12-03
+=======================
+* Defined 'canonical path' term and qualities for path_spec(). Additionally,
+  all trailing slash characters are now being stripped to better match
+  easy of use and unambiguous lexical representation.
+  Breaking (backward-incompatible) change.
+
+
 2026-11-19 - 2026-11-19
 =======================
 * shell-glossary can now be built as a library suitable for sourcing by shell
