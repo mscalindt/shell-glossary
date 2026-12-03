@@ -98,7 +98,7 @@ map_rev() {
     }
 
     # Assert $1 is a whole number to prevent a fatal expansion error
-    # (decimal treated as octal) in PE.
+    # (decimal treated as octal) in AE.
     assert -whole-n "$1" || exit 255
 
     # Set additional parameter on $1 to act as an offset.
