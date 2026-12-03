@@ -86,7 +86,7 @@ map_find() {
     }
 
     # Assert $1 is a whole number to prevent a fatal expansion error
-    # (decimal treated as octal) in PE.
+    # (decimal treated as octal) in AE.
     assert -whole-n "$1" || exit 255
 
     # Parse $2/$@ in chunks of 8.
