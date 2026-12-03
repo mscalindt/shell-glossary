@@ -35,6 +35,11 @@
 #! .ec:
 # (255) input error
 #! .desc.ext:
+# Canonical paths are largely an implementation-defined string. Options
+# `-canonical-path` and `-fs-canonical-path` only assert the respective
+# essential qualities that make a path canonical, and additionally
+# abide by any POSIX-mandated implementation-defined exceptions.
+#
 # Empty input will assert false (return code `1`) by default; on string types
 # with multiple input, `2` might be returned instead.
 #
